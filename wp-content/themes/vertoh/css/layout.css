@@ -112,7 +112,7 @@ header.header:not(.v2) .right-icon {
 
 header.header.transparent .site-logo a,
 header.header .site-logo.white {
-    background: url("/2018/wp-content/themes/vertoh/images/logo-white.png") no-repeat top left;
+    background: url("/2017/wp-content/themes/vertoh/images/logo-white.png") no-repeat top left;
     display: block;
     width: 136px;
     height: 26px;
@@ -122,7 +122,7 @@ header.header .site-logo.white {
 header.header .site-logo a,
 header.header.transparent.shrink .site-logo a,
 header.header.transparent.shrink .site-logo.white {
-    background: url("/2018/wp-content/themes/vertoh/images/logo.png") no-repeat top left;
+    background: url("/2017/wp-content/themes/vertoh/images/logo.png") no-repeat top left;
     display: block;
     width: 136px;
     height: 26px;
@@ -2366,7 +2366,7 @@ section.map-slider .swap-cities-list .gradient-overlay {
     top: 0;
 
     pointer-events:none;
-    background: url("/2018/wp-content/themes/vertoh/images/misc/map-overlay-left.png") repeat-y,  url("/2018/wp-content/themes/vertoh/images/misc/map-overlay-right.png") right repeat-y;
+    background: url("/2017/wp-content/themes/vertoh/images/misc/map-overlay-left.png") repeat-y,  url("/2017/wp-content/themes/vertoh/images/misc/map-overlay-right.png") right repeat-y;
     z-index: 2;
 }
 
@@ -5308,7 +5308,7 @@ p.leading {
         margin-left: -16px;
         position: absolute;
         cursor: pointer;
-        background: url('/2018/wp-content/themes/vertoh/royalslider/skins/universal/rs-universal.png');
+        background: url('/2017/wp-content/themes/vertoh/royalslider/skins/universal/rs-universal.png');
         background-color: rgba(0, 0, 0, 0);
         border-radius: 2px;
     }
@@ -6053,7 +6053,7 @@ div.flipper.small h3 {
 }
 
 .rsDefault .rsArrowIcn {
-    background: url("/2018/wp-content/themes/vertoh/images/misc/rs-default_2.png");
+    background: url("/2017/wp-content/themes/vertoh/images/misc/rs-default_2.png");
 }
 .top-margin{
     margin:0px !important;

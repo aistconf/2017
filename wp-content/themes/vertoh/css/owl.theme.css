@@ -74,5 +74,5 @@
 /* preloading images */
 .owl-item.loading{
 	min-height: 150px;
-	background: url('/2018/wp-content/themes/vertoh/images/misc/AjaxLoader.gif') no-repeat center center
+	background: url('/2017/wp-content/themes/vertoh/images/misc/AjaxLoader.gif') no-repeat center center
 }
